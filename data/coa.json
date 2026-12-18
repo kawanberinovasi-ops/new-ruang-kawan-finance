@@ -1,0 +1,656 @@
+{
+  "range": "'COA & Saldo'!A1:Z120",
+  "values": [
+    [
+      "CHART OF ACCOUNTS & SALDO AKUN"
+    ],
+    [
+      "Saldo dihitung dari jurnal berstatus Posted sampai tanggal cutoff di Dashboard Owner!B4. Akun bank dikontrol terpisah dengan rekening koran."
+    ],
+    [],
+    [
+      "Kode akun",
+      "Nama akun",
+      "Tipe akun",
+      "Saldo normal",
+      "Kelompok laporan",
+      "Saldo per cutoff",
+      "Klasifikasi dashboard"
+    ],
+    [
+      "1110",
+      "Bank — Operating",
+      "Asset",
+      "Debit",
+      "Cash & Bank",
+      "–"
+    ],
+    [
+      "1120",
+      "Kas Kecil / Cash on Hand",
+      "Asset",
+      "Debit",
+      "Cash & Bank",
+      "–"
+    ],
+    [
+      "1130",
+      "Piutang Usaha — Client",
+      "Asset",
+      "Debit",
+      "Accounts Receivable",
+      "–"
+    ],
+    [
+      "1140",
+      "Piutang Karyawan / Owner",
+      "Asset",
+      "Debit",
+      "Other Receivable",
+      "–"
+    ],
+    [
+      "1150",
+      "Biaya Dibayar Dimuka",
+      "Asset",
+      "Debit",
+      "Prepaid Expenses",
+      "–"
+    ],
+    [
+      "1160",
+      "Pajak Dibayar Dimuka / Withholding Receivable",
+      "Asset",
+      "Debit",
+      "Tax Assets",
+      "–"
+    ],
+    [
+      "1190",
+      "Aset Lancar Lainnya",
+      "Asset",
+      "Debit",
+      "Other Current Assets",
+      "–"
+    ],
+    [
+      "1210",
+      "Peralatan & Aset Kantor",
+      "Asset",
+      "Debit",
+      "Fixed Assets",
+      "–"
+    ],
+    [
+      "1220",
+      "Akumulasi Penyusutan — Peralatan",
+      "Asset",
+      "Credit",
+      "Accumulated Depreciation",
+      "–"
+    ],
+    [
+      "1290",
+      "Aset Tidak Lancar Lainnya",
+      "Asset",
+      "Debit",
+      "Other Non-current Assets",
+      "–"
+    ],
+    [
+      "2110",
+      "Utang Usaha — Vendor",
+      "Liability",
+      "Credit",
+      "Accounts Payable",
+      "–"
+    ],
+    [
+      "2120",
+      "Uang Muka Client / Pendapatan Diterima Dimuka",
+      "Liability",
+      "Credit",
+      "Customer Advances",
+      "–"
+    ],
+    [
+      "2130",
+      "Beban Akrual",
+      "Liability",
+      "Credit",
+      "Accrued Expenses",
+      "–"
+    ],
+    [
+      "2140",
+      "Utang Pajak",
+      "Liability",
+      "Credit",
+      "Tax Payable",
+      "–"
+    ],
+    [
+      "2150",
+      "Utang Karyawan / Lainnya",
+      "Liability",
+      "Credit",
+      "Other Payables",
+      "–"
+    ],
+    [
+      "2190",
+      "Kewajiban Lancar Lainnya",
+      "Liability",
+      "Credit",
+      "Other Current Liabilities",
+      "–"
+    ],
+    [
+      "2210",
+      "Utang / Pinjaman Jangka Panjang",
+      "Liability",
+      "Credit",
+      "Loans",
+      "–"
+    ],
+    [
+      "3110",
+      "Modal Disetor Owner",
+      "Equity",
+      "Credit",
+      "Owner Capital",
+      "–"
+    ],
+    [
+      "3210",
+      "Laba Ditahan",
+      "Equity",
+      "Credit",
+      "Retained Earnings",
+      "–"
+    ],
+    [
+      "3310",
+      "Owner Draw / Distribusi / Dividen",
+      "Equity",
+      "Debit",
+      "Owner Distribution",
+      "–"
+    ],
+    [
+      "4110",
+      "Revenue — Event Experience Management",
+      "Revenue",
+      "Credit",
+      "Event Experience Management",
+      "–"
+    ],
+    [
+      "4120",
+      "Revenue — Digital System",
+      "Revenue",
+      "Credit",
+      "Digital System",
+      "–"
+    ],
+    [
+      "4130",
+      "Revenue — Coreva",
+      "Revenue",
+      "Credit",
+      "Coreva",
+      "–"
+    ],
+    [
+      "4140",
+      "Revenue — Stripmate",
+      "Revenue",
+      "Credit",
+      "Stripmate",
+      "–"
+    ],
+    [
+      "4150",
+      "Revenue — Program Development",
+      "Revenue",
+      "Credit",
+      "Program Development",
+      "–"
+    ],
+    [
+      "4160",
+      "Revenue — Media & Creative Production",
+      "Revenue",
+      "Credit",
+      "Media & Creative Production",
+      "–"
+    ],
+    [
+      "4190",
+      "Pendapatan Operasional Lainnya",
+      "Revenue",
+      "Credit",
+      "Other Operating Revenue",
+      "–"
+    ],
+    [
+      "4210",
+      "Pendapatan Bunga / Jasa Giro",
+      "Other Income",
+      "Credit",
+      "Interest Income",
+      "–"
+    ],
+    [
+      "4290",
+      "Pendapatan Non-Operasional Lainnya",
+      "Other Income",
+      "Credit",
+      "Other Income",
+      "–"
+    ],
+    [
+      "5110",
+      "HPP — Event Experience Management",
+      "COGS",
+      "Debit",
+      "Event Experience Management",
+      "–"
+    ],
+    [
+      "5120",
+      "HPP — Digital System",
+      "COGS",
+      "Debit",
+      "Digital System",
+      "–"
+    ],
+    [
+      "5130",
+      "HPP — Coreva",
+      "COGS",
+      "Debit",
+      "Coreva",
+      "–"
+    ],
+    [
+      "5140",
+      "HPP — Stripmate",
+      "COGS",
+      "Debit",
+      "Stripmate",
+      "–"
+    ],
+    [
+      "5150",
+      "HPP — Program Development",
+      "COGS",
+      "Debit",
+      "Program Development",
+      "–"
+    ],
+    [
+      "5160",
+      "HPP — Media & Creative Production",
+      "COGS",
+      "Debit",
+      "Media & Creative Production",
+      "–"
+    ],
+    [
+      "5210",
+      "Marketing & Sales Incentive — Project",
+      "COGS",
+      "Debit",
+      "Marketing / Sales Incentive",
+      "–"
+    ],
+    [
+      "5220",
+      "Development Incentive — Project",
+      "COGS",
+      "Debit",
+      "Development Incentive",
+      "–"
+    ],
+    [
+      "5230",
+      "Project Tax & Other Direct Cost",
+      "COGS",
+      "Debit",
+      "Project Tax & Other",
+      "–"
+    ],
+    [
+      "5290",
+      "Direct Project Cost Lainnya",
+      "COGS",
+      "Debit",
+      "Other Direct HPP",
+      "–"
+    ],
+    [
+      "6110",
+      "CEO Salary",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "C-Level Salary"
+    ],
+    [
+      "6120",
+      "COO Salary",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "C-Level Salary"
+    ],
+    [
+      "6130",
+      "CTO Salary",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "C-Level Salary"
+    ],
+    [
+      "6140",
+      "Non-Project Staff / Retainer",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6150",
+      "Employee Benefits",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6160",
+      "BD / Sales Staff Compensation",
+      "Expense",
+      "Debit",
+      "People Cost",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6170",
+      "Growth Marketing Retainer",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6210",
+      "Corporate Advertising",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6220",
+      "Content & Social Media Retainer",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6230",
+      "Lead Generation Tools",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6240",
+      "Corporate Branding & Design",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6250",
+      "Client Relations / Entertainment",
+      "Expense",
+      "Debit",
+      "Sales & Marketing",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6310",
+      "Workspace / Email / Cloud",
+      "Expense",
+      "Debit",
+      "Software & Technology",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6320",
+      "AI / SaaS Tools",
+      "Expense",
+      "Debit",
+      "Software & Technology",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6330",
+      "Corporate Domain & Hosting",
+      "Expense",
+      "Debit",
+      "Software & Technology",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6340",
+      "Finance / Accounting Software",
+      "Expense",
+      "Debit",
+      "Software & Technology",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6410",
+      "Office Supplies",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6420",
+      "Internet & Communication",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6430",
+      "Bank & Payment Fees",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6440",
+      "Accounting / Legal / Tax Professional",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6450",
+      "Printing & Stationery",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6460",
+      "Corporate Permits & Registration",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6470",
+      "Utilities — Electricity & Water",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6480",
+      "Office Security & Cleaning",
+      "Expense",
+      "Debit",
+      "General & Administrative",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6510",
+      "Training & Certification",
+      "Expense",
+      "Debit",
+      "People Development",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6520",
+      "Recruitment & Hiring",
+      "Expense",
+      "Debit",
+      "People Development",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6530",
+      "Team Welfare & Internal Meeting",
+      "Expense",
+      "Debit",
+      "People Development",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6610",
+      "Local Transport — Non Project",
+      "Expense",
+      "Debit",
+      "Travel & Mobility",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6620",
+      "Travel & Accommodation — Non Project",
+      "Expense",
+      "Debit",
+      "Travel & Mobility",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6710",
+      "Equipment Depreciation",
+      "Expense",
+      "Debit",
+      "Depreciation & Equipment",
+      "–",
+      "Fixed OPEX"
+    ],
+    [
+      "6720",
+      "Equipment Maintenance",
+      "Expense",
+      "Debit",
+      "Depreciation & Equipment",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6810",
+      "Miscellaneous OPEX",
+      "Expense",
+      "Debit",
+      "Other OPEX",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6910",
+      "Non-Project Taxes & Charges",
+      "Expense",
+      "Debit",
+      "Taxes & Charges",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "6920",
+      "Beban Pajak Final — PPh 0,5% UMKM (PT Perorangan)",
+      "Expense",
+      "Debit",
+      "Taxes & Charges",
+      "–",
+      "Variable OPEX"
+    ],
+    [
+      "7190",
+      "Beban Non-Operasional Lainnya",
+      "Other Expense",
+      "Debit",
+      "Other Expense",
+      "–",
+      "Other Expense"
+    ],
+    [
+      "7990",
+      "Direct Project Cost Reclass / Clearing",
+      "Clearing",
+      "Debit",
+      "Clearing",
+      "–"
+    ]
+  ]
+}

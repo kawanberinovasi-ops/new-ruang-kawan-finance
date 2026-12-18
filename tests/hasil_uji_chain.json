@@ -1,0 +1,1161 @@
+{
+ "lolos": 112,
+ "total": 112,
+ "hasil": [
+  {
+   "kelompok": "0 Data awal (impor spreadsheet)",
+   "uji": "Total aset per 16 Des 2026 = Rp213.256.644",
+   "lolos": true,
+   "detail": {
+    "hasil": 213256644.0,
+    "harapan": 213256644
+   }
+  },
+  {
+   "kelompok": "0 Data awal (impor spreadsheet)",
+   "uji": "Neraca seimbang",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "0 Data awal (impor spreadsheet)",
+   "uji": "Laba berjalan 2026 = Rp65.289.628",
+   "lolos": true,
+   "detail": {
+    "hasil": 65289628.0,
+    "harapan": 65289628
+   }
+  },
+  {
+   "kelompok": "0 Data awal (impor spreadsheet)",
+   "uji": "Deanendra sudah di omzet: saldo 4290 = 0",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "0 Data awal (impor spreadsheet)",
+   "uji": "Piutang ber-ID tagihan = Rp170.400.473",
+   "lolos": true,
+   "detail": {
+    "hasil": 170400473.0,
+    "harapan": 170400473
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "CEO dikenali sebagai exec",
+   "lolos": true,
+   "detail": {
+    "hasil": "exec",
+    "harapan": "exec"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "COO dikenali sebagai exec",
+   "lolos": true,
+   "detail": {
+    "hasil": "exec",
+    "harapan": "exec"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Finance belum diberi akses → tanpa peran",
+   "lolos": true,
+   "detail": {
+    "hasil": null,
+    "harapan": null
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Tanpa akses: jurnal tidak terlihat (RLS)",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Tanpa akses: tidak bisa input transaksi",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran tanpa akses tidak boleh input"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Setelah diberi CEO: finance berperan finance",
+   "lolos": true,
+   "detail": {
+    "hasil": "finance",
+    "harapan": "finance"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Finance tidak bisa memberi akses",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran finance tidak boleh admin"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Tidak ada peran 'exec' yang bisa diberikan",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Peran exec tidak dikenal"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Viewer bisa baca laporan",
+   "lolos": true,
+   "detail": {
+    "hasil": 213256644.0,
+    "harapan": 213256644
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Viewer tidak bisa input",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran viewer tidak boleh input"
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Pemohon tidak melihat jurnal",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "Finance tidak melihat daftar akses",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "1 Akses: CEO & COO penuh, lainnya hanya bila diberi",
+   "uji": "CEO melihat daftar akses (3)",
+   "lolos": true,
+   "detail": {
+    "hasil": 3.0,
+    "harapan": 3
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Proyek dibuat dari deal Won, nilai kontrak Rp60 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 60000000.0,
+    "harapan": 60000000
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Lini layanan ditebak dari business unit (MICE → event)",
+   "lolos": true,
+   "detail": {
+    "hasil": "event",
+    "harapan": "event"
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Langkah berikutnya: isi RAB",
+   "lolos": true,
+   "detail": [
+    "project lead: Isi RAB: HPP per vendor, fee, dan overhead sebelum ada pengeluaran"
+   ]
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Deal yang sama tidak membuat proyek dobel",
+   "lolos": true,
+   "detail": {
+    "hasil": "true",
+    "harapan": "true"
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Deal belum Won ditolak",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Deal belum Won (tahap: Proposal)"
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "RAB HPP = Rp40 jt (qty × harga)",
+   "lolos": true,
+   "detail": {
+    "hasil": 40000000.0,
+    "harapan": 40000000
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Margin RAB = Rp20 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 20000000.0,
+    "harapan": 20000000
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Akun HPP otomatis dari lini layanan (5110)",
+   "lolos": true,
+   "detail": {
+    "hasil": "5110",
+    "harapan": "5110"
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "Finance tidak bisa menyetujui RAB",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran finance tidak boleh approve"
+   }
+  },
+  {
+   "kelompok": "2 Deal Won → proyek → RAB (otomatis)",
+   "uji": "RAB disetujui terkunci",
+   "lolos": true,
+   "detail": {
+    "ditolak": "RAB sudah disetujui; minta CEO/COO membuka kembali"
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "PPh final = 0,5% × Rp30 jt = Rp150.000",
+   "lolos": true,
+   "detail": {
+    "hasil": 150000.0,
+    "harapan": 150000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Piutang ID 1130|INV/CI/2026/12/UJI-1 = Rp30 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 30000000.0,
+    "harapan": 30000000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Utang PPh masa Des naik Rp150.000 (ID 2140|PPH-202612)",
+   "lolos": true,
+   "detail": {
+    "hasil": 150000.0,
+    "harapan": 150000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Omzet proyek di kontrol proyek = Rp30 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 30000000.0,
+    "harapan": 30000000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Sisa kontrak belum ditagih = Rp30 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 30000000.0,
+    "harapan": 30000000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Laba bersih naik Rp29,85 jt (omzet − PPh)",
+   "lolos": true,
+   "detail": {
+    "hasil": 29850000.0,
+    "harapan": 29850000
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Rekap PPh Des: terutang ikut naik",
+   "lolos": true,
+   "detail": {
+    "hasil": 1.0,
+    "harapan": true
+   }
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Langkah berikutnya: kirim invoice, jatuh tempo, setor PPh tgl 15",
+   "lolos": true,
+   "detail": [
+    "finance: Kirim invoice ke klien dan lampirkan PDF-nya di sini",
+    "finance: Pantau pembayaran Rp30.000.000; jatuh tempo 31 Dec 2026",
+    "finance: PPh final Rp150.000 masuk utang pajak; setor paling lambat 15 Jan 2027"
+   ]
+  },
+  {
+   "kelompok": "3 Invoice → piutang + omzet + PPh final 0,5% (otomatis)",
+   "uji": "Neraca tetap seimbang",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Rp15 jt cukup 1 persetujuan",
+   "lolos": true,
+   "detail": {
+    "hasil": 1.0,
+    "harapan": 1
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Pemohon melihat pengajuannya sendiri",
+   "lolos": true,
+   "detail": {
+    "hasil": 1.0,
+    "harapan": 1
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Pemohon tidak bisa menyetujui",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran requester tidak boleh approve"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Disetujui CEO → status disetujui",
+   "lolos": true,
+   "detail": {
+    "hasil": "disetujui",
+    "harapan": "disetujui"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Langkah berikutnya: finance transfer",
+   "lolos": true,
+   "detail": [
+    "finance: Transfer Rp15.000.000 ke penerima lalu catat pembayaran (atau cocokkan dari mutasi bank)"
+   ]
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Rp50 jt perlu 2 persetujuan (CEO & COO)",
+   "lolos": true,
+   "detail": {
+    "hasil": 2.0,
+    "harapan": 2
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Peringatan: total biaya melebihi RAB",
+   "lolos": true,
+   "detail": [
+    "CEO/COO: Total biaya proyek + pengajuan ini Rp65.000.000 melebihi RAB Rp40.000.000",
+    "CEO/COO: Nominal ≥ Rp50.000.000: perlu persetujuan CEO dan COO"
+   ]
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Satu persetujuan belum cukup",
+   "lolos": true,
+   "detail": {
+    "hasil": "diajukan",
+    "harapan": "diajukan"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "CEO tidak bisa menyetujui dua kali",
+   "lolos": true,
+   "detail": {
+    "ditolak": "duplicate key value violates unique constraint \"fin_approvals_entity_type_entity_id_decided_by_key\""
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "COO menyetujui → disetujui",
+   "lolos": true,
+   "detail": {
+    "hasil": "disetujui",
+    "harapan": "disetujui"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "CEO tidak bisa menyetujui pengajuannya sendiri",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Pemohon tidak boleh menyetujui pengajuannya sendiri"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Uang muka belum disetujui tidak bisa dibayar",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Pengajuan PJ-2612-004 belum disetujui (status diajukan)"
+   }
+  },
+  {
+   "kelompok": "4 Pengajuan → persetujuan (batas Rp50 jt)",
+   "uji": "Pengajuan ditolak → status ditolak",
+   "lolos": true,
+   "detail": {
+    "hasil": "ditolak",
+    "harapan": "ditolak"
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "4 baris baru",
+   "lolos": true,
+   "detail": {
+    "hasil": 4.0,
+    "harapan": 4
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "3 baris punya saran pasangan",
+   "lolos": true,
+   "detail": {
+    "hasil": 3.0,
+    "harapan": 3
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "1 baris belum dikenali",
+   "lolos": true,
+   "detail": {
+    "hasil": 1.0,
+    "harapan": 1
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Uang masuk Rp30 jt → pelunasan piutang invoice",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "new_transaction",
+     "1130|INV/CI/2026/12/UJI-1"
+    ],
+    "harapan": [
+     "new_transaction",
+     "1130|INV/CI/2026/12/UJI-1"
+    ]
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Uang keluar Rp15 jt → bayar pengajuan disetujui",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "pay_request",
+     "PJ-2612-001"
+    ],
+    "harapan": [
+     "pay_request",
+     "PJ-2612-001"
+    ]
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "'BIAYA ADM' → akun 6430 (aturan)",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "new_transaction",
+     "6430"
+    ],
+    "harapan": [
+     "new_transaction",
+     "6430"
+    ]
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "File yang sama tidak bisa diimpor dua kali",
+   "lolos": true,
+   "detail": {
+    "ditolak": "File rekening koran ini sudah pernah diimpor"
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Baris yang sama di file lain terdeteksi duplikat",
+   "lolos": true,
+   "detail": {
+    "hasil": 2.0,
+    "harapan": 2
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Setelah dikonfirmasi: piutang invoice lunas (0)",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Pengajuan dibayar → uang muka 1140 Rp15 jt (belum biaya)",
+   "lolos": true,
+   "detail": {
+    "hasil": 15000000.0,
+    "harapan": 15000000
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Langkah berikutnya: pemohon unggah realisasi",
+   "lolos": true,
+   "detail": [
+    "finance: Unggah bukti transfer",
+    "pemohon: Unggah nota realisasi paling lambat 7 hari setelah kegiatan; sampai itu Rp15.000.000 tercatat sebagai uang muka (1140), belum biaya"
+   ]
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Uang muka + pengajuan disetujui masuk 'committed' (15 + 50 jt), belum HPP",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "65000000.00",
+     "0"
+    ],
+    "harapan": [
+     "65000000.00",
+     "0"
+    ]
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Baris tanpa saran harus diisi akunnya dulu",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Belum ada saran; isi akun lawan dulu"
+   }
+  },
+  {
+   "kelompok": "5 Rekening koran → saran pasangan → konfirmasi",
+   "uji": "Semua baris impor cocok",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Orang lain tidak bisa merealisasi pengajuan pemohon",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: hanya pemohon atau finance"
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Total realisasi Rp13,5 jt, selisih −Rp1,5 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     13500000.0,
+     -1500000.0
+    ],
+    "harapan": [
+     13500000,
+     -1500000
+    ]
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Langkah berikutnya: kembalikan sisa Rp1,5 jt",
+   "lolos": true,
+   "detail": [
+    "pemohon: Kembalikan sisa uang muka Rp1.500.000 ke rekening/kas perusahaan",
+    "finance: Catat pengembalian sisa saat uang diterima (Realisasi › Catat pengembalian)",
+    "pemohon: Lengkapi foto nota untuk setiap baris realisasi"
+   ]
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Sisa uang muka 1140 = Rp1,5 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 1500000.0,
+    "harapan": 1500000
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "HPP aktual proyek = Rp13,5 jt (akun 5110 dari pengajuan)",
+   "lolos": true,
+   "detail": {
+    "hasil": 13500000.0,
+    "harapan": 13500000
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Committed proyek tinggal pengajuan Rp50 jt yang disetujui",
+   "lolos": true,
+   "detail": {
+    "hasil": 50000000.0,
+    "harapan": 50000000
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Sisa RAB = 40 − 13,5 − 50 = −Rp23,5 jt (tanda bahaya)",
+   "lolos": true,
+   "detail": {
+    "hasil": -23500000.0,
+    "harapan": -23500000
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Sisa dikembalikan → 1140 = 0, pengajuan selesai",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     0.0,
+     "selesai"
+    ],
+    "harapan": [
+     0.0,
+     "selesai"
+    ]
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Reimburse direalisasi → utang ke pemohon 2150 Rp2 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 2000000.0,
+    "harapan": 2000000
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Reimburse dibayar → 2150 = 0",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "Realisasi lebih besar → 1140 tutup, kekurangan Rp200 rb jadi utang 2150",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     0.0,
+     200000.0
+    ],
+    "harapan": [
+     0.0,
+     200000.0
+    ]
+   }
+  },
+  {
+   "kelompok": "6 Realisasi: di mana & apa yang terisi otomatis",
+   "uji": "OPEX Des akun 6610 tercatat Rp1,2 jt",
+   "lolos": true,
+   "detail": {
+    "hasil": 1200000.0,
+    "harapan": 1200000
+   }
+  },
+  {
+   "kelompok": "7 Input chat → usulan → transaksi",
+   "uji": "Chat menjadi draft transaksi + langkah 'unggah bukti'",
+   "lolos": true,
+   "detail": [
+    "finance: Unggah bukti (nota/transfer)",
+    "finance: Periksa lalu posting transaksi"
+   ]
+  },
+  {
+   "kelompok": "7 Input chat → usulan → transaksi",
+   "uji": "Diposting; bank belum dicocokkan → ada langkah cocokkan",
+   "lolos": true,
+   "detail": [
+    "finance: Cocokkan dengan mutasi bank saat rekening koran diunggah"
+   ]
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Baris jurnal posted tidak bisa diubah",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Jurnal sudah diposting; koreksi lewat jurnal balik, bukan mengubah baris"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Jurnal posted tidak bisa dihapus",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Jurnal posted tidak bisa dihapus"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Jurnal tidak seimbang ditolak",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Jurnal JU26-01012 tidak seimbang: debit 100.00 ≠ kredit 90.00"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Akun kontrol tanpa ID tagihan ditolak",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akun 1130 wajib diisi ID tagihan (piutang/utang)"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Pengguna login tidak bisa menulis tabel langsung",
+   "lolos": true,
+   "detail": {
+    "ditolak": "permission denied for table fin_settings"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Log audit tidak bisa diubah",
+   "lolos": true,
+   "detail": {
+    "ditolak": "fin_audit_log hanya bisa ditambah, tidak bisa diubah/dihapus"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Jurnal balik: jurnal asal berstatus reversed",
+   "lolos": true,
+   "detail": {
+    "hasil": "reversed",
+    "harapan": "reversed"
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Jurnal balik: efek bersih nol",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "8 Penjaga: angka tidak bisa diubah diam-diam",
+   "uji": "Audit mencatat perubahan oleh finance",
+   "lolos": true,
+   "detail": null
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Finance tidak bisa menutup buku",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran finance tidak boleh approve"
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Cek gagal → buku tidak ditutup, daftar perbaikan muncul",
+   "lolos": true,
+   "detail": {
+    "gagal": [
+     "Bank cocok",
+     "Piutang klien cocok",
+     "Utang lain cocok",
+     "PPh final wajar"
+    ],
+    "langkah": [
+     "finance: Perbaiki: Bank cocok — Positif = saldo jurnal lebih besar dari rekening koran",
+     "finance: Perbaiki: Piutang klien cocok — Selisih = saldo 1130 tanpa ID tagihan",
+     "finance: Perbaiki: Utang lain cocok — Selisih = saldo tanpa ID tagihan",
+     "finance: Perbaiki: PPh final wajar — Negatif = kurang diakru"
+    ]
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Laba bersih Des (jurnal) dipakai sebagai dasar",
+   "lolos": true,
+   "detail": {
+    "hasil": 45778584.73,
+    "harapan": 45778584.73
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Rugi Nov dibawa ke Des (jurnal)",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Dasar alokasi = laba Des + rugi Nov",
+   "lolos": true,
+   "detail": {
+    "hasil": 45778584.73,
+    "harapan": 45778584.73
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Laba ditahan = 70% dasar",
+   "lolos": true,
+   "detail": {
+    "hasil": 32045009.0,
+    "harapan": 32045009
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Dana darurat = dasar − laba ditahan",
+   "lolos": true,
+   "detail": {
+    "hasil": 13733576.0,
+    "harapan": 13733576
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Periode tertutup menolak posting baru",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Periode 2026-12 sudah ditutup; buka kembali dulu atau catat di periode berjalan"
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Uji rumus alokasi sheet: Des 19.341.939 + Nov −5.264.860",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "9853955",
+     "4223124"
+    ],
+    "harapan": [
+     9853955,
+     4223124
+    ]
+   }
+  },
+  {
+   "kelompok": "9 Tutup buku Desember: cek kontrol & alokasi 70/30",
+   "uji": "Dibuka kembali → status open",
+   "lolos": true,
+   "detail": {
+    "hasil": "open",
+    "harapan": "open"
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Paket ahu: sheet lengkap & terisi",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     [
+      "Laporan Posisi Keuangan",
+      "Laporan Laba Rugi",
+      "Catatan"
+     ],
+     true
+    ],
+    "harapan": [
+     [
+      "Laporan Posisi Keuangan",
+      "Laporan Laba Rugi",
+      "Catatan"
+     ],
+     true
+    ]
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Paket coretax: sheet lengkap & terisi",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     [
+      "Rekap PPh Final",
+      "Lampiran 1-D (draf)",
+      "Setoran PPh"
+     ],
+     true
+    ],
+    "harapan": [
+     [
+      "Rekap PPh Final",
+      "Lampiran 1-D (draf)",
+      "Setoran PPh"
+     ],
+     true
+    ]
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Paket bank_tender: sheet lengkap & terisi",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     [
+      "Posisi Keuangan",
+      "Laba Rugi (PSAK 118)",
+      "Perubahan Ekuitas",
+      "Aset Tetap",
+      "Pengalaman Proyek",
+      "Umur Piutang"
+     ],
+     true
+    ],
+    "harapan": [
+     [
+      "Posisi Keuangan",
+      "Laba Rugi (PSAK 118)",
+      "Perubahan Ekuitas",
+      "Aset Tetap",
+      "Pengalaman Proyek",
+      "Umur Piutang"
+     ],
+     true
+    ]
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Paket investor: sheet lengkap & terisi",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     [
+      "Ringkasan",
+      "Laba Rugi Bulanan",
+      "Kas Bulanan",
+      "Umur Piutang",
+      "Alokasi 70-30"
+     ],
+     true
+    ],
+    "harapan": [
+     [
+      "Ringkasan",
+      "Laba Rugi Bulanan",
+      "Kas Bulanan",
+      "Umur Piutang",
+      "Alokasi 70-30"
+     ],
+     true
+    ]
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Paket internal: sheet lengkap & terisi",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     [
+      "Laba Rugi Bulanan",
+      "Neraca",
+      "Proyek vs RAB",
+      "OPEX vs Anggaran",
+      "Pengajuan & Realisasi",
+      "Piutang & Utang",
+      "Mutasi Bank",
+      "Jurnal Umum",
+      "Cek Kontrol"
+     ],
+     true
+    ],
+    "harapan": [
+     [
+      "Laba Rugi Bulanan",
+      "Neraca",
+      "Proyek vs RAB",
+      "OPEX vs Anggaran",
+      "Pengajuan & Realisasi",
+      "Piutang & Utang",
+      "Mutasi Bank",
+      "Jurnal Umum",
+      "Cek Kontrol"
+     ],
+     true
+    ]
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Temuan: belum ada setoran PPh final tercatat di 2026",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "Pemohon tidak bisa mengunduh laporan",
+   "lolos": true,
+   "detail": {
+    "ditolak": "Akses ditolak: peran requester tidak boleh read"
+   }
+  },
+  {
+   "kelompok": "10 Paket unduhan per kebutuhan",
+   "uji": "PSAK 118: kategori operasi/investasi/pendanaan/pajak",
+   "lolos": true,
+   "detail": {
+    "hasil": [
+     "Investasi",
+     "Operasi",
+     "Pajak",
+     "Pendanaan",
+     "Perlu Klasifikasi",
+     "Subtotal"
+    ],
+    "harapan": [
+     "Investasi",
+     "Operasi",
+     "Pajak",
+     "Pendanaan",
+     "Perlu Klasifikasi",
+     "Subtotal"
+    ]
+   }
+  },
+  {
+   "kelompok": "11 Langkah berikutnya per peran",
+   "uji": "CEO melihat semua tugas termasuk 'Tentukan umur manfaat aset'",
+   "lolos": true,
+   "detail": [
+    [
+     "finance",
+     "Bayar pengajuan disetujui PJ-2612-002"
+    ],
+    [
+     "finance",
+     "Terbitkan invoice sisa kontrak PT Uji Klien — MICE (Meeting, Incentives, Conference, Exhibition)"
+    ],
+    [
+     "CEO/COO",
+     "Tentukan umur manfaat aset: Peralatan & aset kantor (13 Jul 2026)"
+    ]
+   ]
+  },
+  {
+   "kelompok": "11 Langkah berikutnya per peran",
+   "uji": "Finance hanya melihat tugas finance/project lead",
+   "lolos": true,
+   "detail": [
+    [
+     "finance",
+     "Bayar pengajuan disetujui PJ-2612-002"
+    ],
+    [
+     "finance",
+     "Terbitkan invoice sisa kontrak PT Uji Klien — MICE (Meeting, Incentives, Conference, Exhibition)"
+    ]
+   ]
+  },
+  {
+   "kelompok": "11 Langkah berikutnya per peran",
+   "uji": "Pemohon hanya melihat tugas pengajuannya",
+   "lolos": true,
+   "detail": []
+  },
+  {
+   "kelompok": "11 Langkah berikutnya per peran",
+   "uji": "Investor tidak mendapat tugas",
+   "lolos": true,
+   "detail": []
+  },
+  {
+   "kelompok": "12 Akhir: semua tetap seimbang",
+   "uji": "Neraca seimbang setelah semua alur",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "12 Akhir: semua tetap seimbang",
+   "uji": "Jurnal seimbang",
+   "lolos": true,
+   "detail": {
+    "hasil": 0.0,
+    "harapan": 0
+   }
+  },
+  {
+   "kelompok": "12 Akhir: semua tetap seimbang",
+   "uji": "Aset 16 Des tidak berubah oleh transaksi uji setelahnya",
+   "lolos": true,
+   "detail": {
+    "hasil": 213256643.59,
+    "harapan": 213256643.59
+   }
+  }
+ ]
+}

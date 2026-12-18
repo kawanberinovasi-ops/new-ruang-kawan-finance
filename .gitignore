@@ -1,0 +1,6 @@
+local/node_modules/
+local/package*.json
+local/loader_chunks/
+local/.loader_key
+tests/__pycache__/
+scripts/__pycache__/
