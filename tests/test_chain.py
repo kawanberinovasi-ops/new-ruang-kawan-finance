@@ -101,6 +101,11 @@ def main():
     eq(G, "Deanendra sudah di omzet: saldo 4290 = 0", one("SELECT COALESCE(sum(net_debit),0) FROM fin_v_ledger WHERE account_code='4290'"), 0)
     eq(G, "Piutang ber-ID tagihan = Rp170.400.473", one("SELECT sum(outstanding) FROM fin_v_obligations WHERE account_code='1130'"), 170400473)
     base_assets = float(t["total_aset"])
+    eq(G, "OPEX Des belum dibayar diakrualkan (2130) = Rp13.544.102", one("SELECT sum(outstanding) FROM fin_v_obligations WHERE account_code='2130'"), 13544102)
+    eq(G, "Laba Des di jurnal ≈ dashboard (19.341.939; beda = proyeksi biaya bank Rp16.000)", round(one("SELECT amount FROM fin_laba_rugi('2026-12-01','2026-12-31') WHERE line_key='laba_bersih'")), 19357939)
+    eq(G, "Nov di jurnal laba Rp374.880 (omzet diakui saat invoice) → tidak ada rugi dibawa", round(one("SELECT amount FROM fin_laba_rugi('2026-11-01','2026-11-30') WHERE line_key='laba_bersih'")), 374880)
+    a0 = one("SELECT row_to_json(a) FROM fin_compute_allocation('2026-12-01') a")
+    eq(G, "Alokasi Des 70/30 = Rp13.550.557 / Rp5.807.382", [a0["retained"], a0["emergency"]], [13550557, 5807382])
 
     # ------------------------------------------------------------------ akses
     G = "1 Akses: CEO & COO penuh, lainnya hanya bila diberi"
@@ -256,7 +261,7 @@ def main():
     no = rpc("system", "SELECT request_no FROM fin_requests WHERE id=%s", (rq,))
     eq(G, "Realisasi lebih besar → 1140 tutup, kekurangan Rp200 rb jadi utang 2150", [float(bal("1140|" + no)), float(bal("2150|" + no))], [0.0, 200000.0])
     as_user("system")
-    eq(G, "OPEX Des akun 6610 tercatat Rp1,2 jt", one("SELECT tercatat FROM fin_opex_vs_budget('2026-12-01') WHERE account_code='6610'"), 1200000)
+    eq(G, "OPEX Des akun 6610 = realisasi Rp1,2 jt + akrual transport Rp91 rb", one("SELECT tercatat FROM fin_opex_vs_budget('2026-12-01') WHERE account_code='6610'"), 1291000)
 
     # ------------------------------------------------------------------ chat
     G = "7 Input chat → usulan → transaksi"
@@ -267,6 +272,21 @@ def main():
     ok(G, "Chat menjadi draft transaksi + langkah 'unggah bukti'", any("bukti" in s for s in steps(r)), steps(r))
     r = rpc("finance", "SELECT fin_post_transaction(%s)", (r["transaction_id"],))
     ok(G, "Diposting; bank belum dicocokkan → ada langkah cocokkan", any("Cocokkan" in s for s in steps(r)), steps(r))
+
+    # ------------------------------------------------------------------ OPEX akrual
+    G = "7b OPEX akrual → dibayar lewat rekening koran"
+    r = rpc("finance", "SELECT fin_import_bank(%s)", (json.dumps({"file_name": "mandiri-des-uji-3.csv", "sha256": "uji-sha-3", "parser": "csv_mandiri",
+            "lines": [{"date": "2026-12-22", "memo": "TRF KE PEMILIK KONTRAKAN", "amount_in": 0, "amount_out": 6000000, "balance": 9}]}),))
+    as_user("system")
+    lid, sg = one("SELECT ARRAY[id, suggestion->>'debit_key'] FROM fin_bank_lines WHERE bank_import_id=%s", (r["bank_import_id"],))
+    eq(G, "Transfer Rp6 jt disarankan melunasi akrual sewa Des", sg, "2130|OPEX-202612-6810-01")
+    rpc("finance", "SELECT fin_confirm_bank_line(%s)", (lid,))
+    eq(G, "Akrual sewa lunas; sisa akrual = Rp7.544.102", bal("2130|OPEX-202612-6810-01") == 0 and float(rpc("system", "SELECT sum(outstanding) FROM fin_v_obligations WHERE account_code='2130'")), 7544102)
+    as_user("system")
+    eq(G, "Beban sewa tidak tercatat dua kali (6810 Des = Rp6 jt akrual + Rp123.456 uji lain)", one("SELECT sum(net_debit) FROM fin_v_ledger WHERE account_code='6810' AND period='2026-12'"), 6123456)
+    r = rpc("finance", "SELECT fin_accrue_opex(%s)", (json.dumps({"period": "2026-12-01", "items": [{"account": "6440", "amount": 1500000, "description": "Jasa konsultan pajak Des", "vendor": "Konsultan Uji"}]}),))
+    ok(G, "Akrual baru → ID tagihan & langkah bayar", r["item"] == 1 and any("Bayar" in s for s in steps(r)), steps(r))
+    denied(G, "Akrual hanya untuk akun beban", "finance", "SELECT fin_accrue_opex('{\"period\":\"2026-12-01\",\"items\":[{\"account\":\"1110\",\"amount\":1}]}')", contains="akun beban")
 
     # ------------------------------------------------------------------ penjaga
     G = "8 Penjaga: angka tidak bisa diubah diam-diam"

@@ -1,4 +1,4 @@
-# Hasil uji alur Ruang Kawan Finance — 112/112 lolos
+# Hasil uji alur Ruang Kawan Finance — 121/121 lolos
 
 
 ## 0 Data awal (impor spreadsheet)
@@ -8,6 +8,10 @@
 - ✅ Laba berjalan 2026 = Rp65.289.628
 - ✅ Deanendra sudah di omzet: saldo 4290 = 0
 - ✅ Piutang ber-ID tagihan = Rp170.400.473
+- ✅ OPEX Des belum dibayar diakrualkan (2130) = Rp13.544.102
+- ✅ Laba Des di jurnal ≈ dashboard (19.341.939; beda = proyeksi biaya bank Rp16.000)
+- ✅ Nov di jurnal laba Rp374.880 (omzet diakui saat invoice) → tidak ada rugi dibawa
+- ✅ Alokasi Des 70/30 = Rp13.550.557 / Rp5.807.382
 
 ## 1 Akses: CEO & COO penuh, lainnya hanya bila diberi
 
@@ -96,12 +100,20 @@
 - ✅ Reimburse direalisasi → utang ke pemohon 2150 Rp2 jt
 - ✅ Reimburse dibayar → 2150 = 0
 - ✅ Realisasi lebih besar → 1140 tutup, kekurangan Rp200 rb jadi utang 2150
-- ✅ OPEX Des akun 6610 tercatat Rp1,2 jt
+- ✅ OPEX Des akun 6610 = realisasi Rp1,2 jt + akrual transport Rp91 rb
 
 ## 7 Input chat → usulan → transaksi
 
 - ✅ Chat menjadi draft transaksi + langkah 'unggah bukti'
 - ✅ Diposting; bank belum dicocokkan → ada langkah cocokkan
+
+## 7b OPEX akrual → dibayar lewat rekening koran
+
+- ✅ Transfer Rp6 jt disarankan melunasi akrual sewa Des
+- ✅ Akrual sewa lunas; sisa akrual = Rp7.544.102
+- ✅ Beban sewa tidak tercatat dua kali (6810 Des = Rp6 jt akrual + Rp123.456 uji lain)
+- ✅ Akrual baru → ID tagihan & langkah bayar
+- ✅ Akrual hanya untuk akun beban
 
 ## 8 Penjaga: angka tidak bisa diubah diam-diam
 

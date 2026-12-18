@@ -24,7 +24,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client python3-psycopg2
       - name: Bangun DB uji (migrasi + impor 2026)
         run: ./local/reset.sh
-      - name: Uji alur & rumus (112 uji)
+      - name: Uji alur & rumus (121 uji)
         run: python3 tests/test_chain.py
       - name: Uji parser rekening koran & chat
         run: node --experimental-strip-types tests/test_parser.ts

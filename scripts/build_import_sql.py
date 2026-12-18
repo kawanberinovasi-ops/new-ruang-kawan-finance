@@ -215,7 +215,10 @@ FROM fin_v_ledger WHERE account_code='1210' AND debit > 0;""")
     jsonb_build_object('account','4290','debit',12950000,'project_id',(SELECT id FROM fin_projects WHERE code='CI-006'),'fund','Nonkas'),
     jsonb_build_object('account','4110','credit',12950000,'project_id',(SELECT id FROM fin_projects WHERE code='CI-006'),'fund','Nonkas')),
   true, 'ADJ26-DEANENDRA');""")
+    # ---------------- OPEX Desember belum dibayar → akrual 31 Des (opsi A, keputusan 18 Des 2026) ----------------
+    opex = json.load(open(os.path.join(DATA, "opex_belum_dibayar_2026_12.json"), encoding="utf-8"))
     out.append("SELECT setval('fin_entry_seq', 1000, false);")
+    out.append("SELECT fin_accrue_opex(" + q(json.dumps({"period": "2026-12-01", "items": opex["items"]}, ensure_ascii=False)) + "::jsonb);")
 
     path = os.path.join(DATA, "import_2026.sql")
     with open(path, "w", encoding="utf-8") as f:

@@ -1,0 +1,14 @@
+{
+ "sumber": "Spreadsheet tab 'Input OPEX Bulanan', Dec 2026, status 'Belum dibayar' (dibaca 18 Des 2026)",
+ "catatan": "Proyeksi biaya bank Rp44.500 tidak diakrualkan: biaya bank tercatat langsung dari rekening koran (s.d. 16 Des sudah Rp28.500).",
+ "items": [
+  {"account": "6110", "amount": 1000000, "description": "Gaji CEO Desember 2026", "vendor": "M. Fauzan Ramdani"},
+  {"account": "6120", "amount": 1000000, "description": "Gaji COO Desember 2026", "vendor": "Dicky Adisaputra"},
+  {"account": "6140", "amount": 4450000, "description": "Gaji staf non-proyek Desember 2026"},
+  {"account": "6810", "amount": 6000000, "description": "Kontrakan / sewa kantor Desember 2026", "vendor": "Kontrakan"},
+  {"account": "6470", "amount": 670002, "description": "Listrik & air Desember 2026", "vendor": "PLN / PDAM Kab Bogor"},
+  {"account": "6420", "amount": 233100, "description": "Internet Desember 2026", "vendor": "MyRepublic"},
+  {"account": "6530", "amount": 100000, "description": "Makan lembur Desember 2026"},
+  {"account": "6610", "amount": 91000, "description": "Transport meeting Desember 2026"}
+ ]
+}

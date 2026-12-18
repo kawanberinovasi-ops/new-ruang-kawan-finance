@@ -38,5 +38,6 @@ erDiagram
 | Pengajuan diajukan | jumlah persetujuan (≥ Rp50 jt: CEO **dan** COO), peringatan melebihi RAB |
 | Pengajuan dibayar | Dr 1140 uang muka (ID `1140\|PJ-…`) / Cr bank — **belum biaya** |
 | Realisasi diunggah | Dr beban/HPP proyek per nota / Cr 1140; sisa → tugas kembalikan, kurang → Cr 2150 reimburse |
+| Akhir bulan: OPEX belum dibayar | Dr beban 6xxx / Cr 2130 (ID `2130\|OPEX-YYYYMM-akun-nn`); transfer yang cocok nominalnya otomatis disarankan melunasi |
 | Tutup buku | penyusutan, 9 cek kontrol, kunci periode, alokasi 70/30 setelah rugi bulan lalu |
 | Apa pun | log audit, langkah berikutnya per peran (`fin_my_next_steps()`) |
