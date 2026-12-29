@@ -26,7 +26,7 @@ Pemohon tidak boleh menyetujui pengajuannya sendiri. Pengajuan ≥ Rp50 jt butuh
 |---|---|
 | Akses | `fin_whoami`, `fin_grant_access`, `fin_revoke_access` |
 | Saldo awal | `fin_set_opening_balance` |
-| Penjualan & proyek | `fin_project_from_deal`, `fin_set_rab`, `fin_approve_rab` |
+| Penjualan & proyek | `fin_project_from_deal`, `fin_create_project`, `fin_update_project`, `fin_set_rab`, `fin_approve_rab` |
 | Invoice | `fin_issue_invoice`, `fin_receive_payment`, `fin_void_invoice` |
 | Transaksi | `fin_save_transaction`, `fin_post_transaction`, `fin_reverse_entry` |
 | Rekening koran & chat | `fin_import_bank`, `fin_confirm_bank_line`, `fin_chat_propose`, `fin_chat_confirm`, `fin_guess_account` |
@@ -51,13 +51,13 @@ Keduanya memanggil RPC dengan JWT pengguna, jadi `finance_pilot_dev` perlu masuk
 
 ```sh
 PGHOST=/tmp PGUSER=postgres ./local/reset.sh   # tiruan Supabase + migrasi (kosong)
-python3 tests/test_chain.py                     # 122 uji alur & rumus, sebagai CEO/COO/finance/pemohon/investor
+python3 tests/test_chain.py                     # 126 uji alur & rumus, sebagai CEO/COO/finance/pemohon/investor
 node --experimental-strip-types tests/test_parser.ts   # 15 uji parser
 ```
 
 **Mode kosong (default).** Sistem dipasang tanpa data transaksi: hanya akun (75), pemetaan laporan, aturan,
 lini layanan. Data perusahaan tidak pernah disimpan di repo ini. Uji di CI berjalan di database kosong
-(122 uji, termasuk saldo awal). Uji dengan data spreadsheet hanya dijalankan lokal (`RKF_MODE=data`).
+(126 uji, termasuk saldo awal). Uji dengan data spreadsheet hanya dijalankan lokal (`RKF_MODE=data`).
 
 ### Hari pertama memakai sistem
 

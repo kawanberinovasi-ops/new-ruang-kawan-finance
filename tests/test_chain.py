@@ -148,6 +148,12 @@ def main():
     eq(G, "Finance tidak melihat daftar akses", rpc("finance", "SELECT count(*) FROM fin_access_grants"), 0)
     eq(G, "CEO melihat daftar akses (3)", rpc("ceo", "SELECT count(*) FROM fin_access_grants"), 3)
 
+    denied(G, "Tanpa akses: tidak bisa menambah pihak", "orang_lain", "SELECT fin_upsert_party('Pihak liar','client')", contains="Akses ditolak")
+    r = rpc("finance", "SELECT fin_create_project(%s)", (json.dumps({"name": "Proyek manual uji", "client": "Klien Manual", "service_line": "digital", "contract_value": 5000000}),))
+    ok(G, "Proyek manual dibuat finance + langkah isi RAB", r["ok"] and any("RAB" in x for x in steps(r)), steps(r))
+    denied(G, "Viewer tidak bisa membuat proyek", "investor", "SELECT fin_create_project('{\"name\":\"x\"}')", contains="Akses ditolak")
+    eq(G, "Proyek manual bisa ditutup", rpc("finance", "SELECT fin_update_project(%s, '{\"status\":\"selesai\"}')->>'ok'", (r["project_id"],)), "true")
+
     # ------------------------------------------------------------------ deal → proyek → RAB
     G = "2 Deal Won → proyek → RAB (otomatis)"
     r = rpc("finance", "SELECT fin_project_from_deal('30000000-0000-0000-0000-000000000001')")

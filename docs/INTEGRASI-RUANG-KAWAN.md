@@ -21,7 +21,7 @@ Aturan tampilan:
 | Layar | Baca | Tulis |
 |---|---|---|
 | Ringkasan | `fin_laba_rugi(from,to)`, `fin_neraca_total(as_of)`, `fin_cash_by_month(from,to)`, `fin_my_next_steps()` | — |
-| Penjualan & proyek | view `fin_v_project_control` | `fin_project_from_deal(lead_id)` |
+| Penjualan & proyek | view `fin_v_project_control` | `fin_project_from_deal(lead_id)`, `fin_create_project(p)` (proyek di luar pipeline), `fin_update_project(id, p)` |
 | RAB | tabel `fin_rab_lines`, view `fin_v_project_control` | `fin_set_rab(project_id, lines)`, `fin_approve_rab(project_id)` (CEO/COO) |
 | Invoice | tabel `fin_invoices`, view `fin_v_obligations` (akun 1130) | `fin_issue_invoice(p)`, `fin_receive_payment(...)`, `fin_void_invoice(...)` |
 | Transaksi | view `fin_v_ledger`, tabel `fin_transactions` | `fin_save_transaction(p)` → `fin_post_transaction(id)`, `fin_reverse_entry(entry_id, alasan)` |
